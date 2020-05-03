@@ -4,6 +4,7 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 
 * Dependencies
 * Server setup
+* Instances & generation
 * Events
 * Schedulers
 * Entities
