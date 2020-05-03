@@ -8,6 +8,7 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 * Blocks
 * Chunk generator
 * Events
+* Inventories
 * Schedulers
 * Entities
 * Commands
