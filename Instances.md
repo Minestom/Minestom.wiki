@@ -24,3 +24,12 @@ Instances do need to have a ChunkGenerator specified, without it no chunk can be
 ```java
 instance.setChunkGenerator(YOUR_GENERATOR);
 ```
+
+It is also important to notice that, by default, the chunks of the instance are only stored in memory. In order to have them stored in file in a persistent way you need to specify a "chunk folder" and to save regularly manually
+
+```java
+// Here is how to create an instance having a chunk folder
+InstanceContainer instanceContainer = instanceManager.createInstanceContainer(YOUR_CHUNK_FOLDER);
+// Save all chunks to files, you can specify a callback in order to know when the saving is done
+instanceContainer.saveChunksToFolder();
+```
