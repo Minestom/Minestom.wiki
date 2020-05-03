@@ -11,6 +11,6 @@ repositories {
 And add the wanted Minestom version to your dependencies (https://jitpack.io/#Minestom/Minestom)
 ```
 dependencies {
-    implementation 'com.github.Minestom:Minestom:-SNAPSHOT'
+    api 'com.github.Minestom:Minestom:-SNAPSHOT'
 }
 ```
