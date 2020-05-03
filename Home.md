@@ -2,9 +2,9 @@ Welcome to the Minestom wiki!
 
 The goal is to make you feel familiar with our "low-level" API and make you capable to develop your own addon meaning a way to create your own kind of server.
 
-* Dependencies
-* Server setup
-* Instances
+* [Dependencies](https://github.com/Minestom/Minestom/wiki/Dependencies)
+* [Server setup](https://github.com/Minestom/Minestom/wiki/Server-setup)
+* [Instances](https://github.com/Minestom/Minestom/wiki/Instances)
 * Blocks
 * Chunk generator
 * Events
