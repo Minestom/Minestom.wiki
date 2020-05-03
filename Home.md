@@ -7,7 +7,7 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 * [Instances](https://github.com/Minestom/Minestom/wiki/Instances)
 * [Blocks](https://github.com/Minestom/Minestom/wiki/Blocks)
 * [Chunk generator](https://github.com/Minestom/Minestom/wiki/Chunk-generator)
-* Events
+* [Events](https://github.com/Minestom/Minestom/wiki/Events)
 * Inventories
 * Schedulers
 * Entities
