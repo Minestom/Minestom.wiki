@@ -20,7 +20,7 @@ And a SharedInstance using:
 SharedInstance sharedInstance = instanceManager.createSharedInstance(instanceContainer);
 ```
 
-Instances do need to have a ChunkGenerator specified, without it no chunk can be generated.
+Instances do need to have a ChunkGenerator specified, without it no chunk can be generated. (check [here](https://github.com/Minestom/Minestom/wiki/Chunk-generator) to make your own)
 ```java
 instance.setChunkGenerator(YOUR_GENERATOR);
 ```
