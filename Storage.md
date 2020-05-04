@@ -9,3 +9,16 @@ You can and should define the StorageSystem (it defines how data is accessed, ca
 storageManager.defineStorageSystem(FileStorageSystem::new);
 ```
 You can easily create your own by implementing the StorageSystem interface.
+
+## Storage folder
+Storage folders are a way to separate your data in multiple categories. There are created/retrieved by calling:
+```java
+StorageFolder storageFolder = storageManager.getFolder(YOUR_FOLDER_PATH);
+```
+You can then write/read anything from it as long as you know the key
+```java
+byte[] data;
+...
+storageFolder.set("test", data);
+data = storageFolder.get("test");
+```
