@@ -10,3 +10,22 @@ Examples of custom blocks can be found [here](https://github.com/Minestom/Minest
 Some things to point out are the CustomBlock#getCustomBlockId which should return a UNIQUE id independent from the vanilla block id and should never be changed after having chunks saved since it could lead to corruption.
 
 There is also a special CustomBlock#getBreakDelay which can be used to customize the breaking time of any custom block, can be disabled when < 0
+
+## Batches
+When manipulating a lot of blocks, it is wiser to make use of a Batch to update all the chunks at once.
+There exist two kinds of Batch, the BlockBatch, and the ChunkBatch.
+
+The BlockBatch is used to modify blocks at multiple different chunks.
+
+In contrary, the ChunkBatch is used to modify a single chunk only (like for chunk generation)
+
+```java
+// Create a BlockBatch
+BlockBatch blockBatch = instance.createBlockBatch();
+
+// Create a ChunkBatch
+ChunkBatch chunkBatch = instance.createChunkBatch(THE_CHUNK_TO_MODIFY);
+```
+
+
+
