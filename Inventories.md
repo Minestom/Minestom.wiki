@@ -19,11 +19,11 @@ There are currently 3 ways of interacting with them.
 
 Inventory conditions are specific to only one inventory. You are able to cancel the interaction by using InventoryConditionResult#setCancel
 ```java
-                inventory.addInventoryCondition((player, slot, clickType, inventoryConditionResult) -> {
-                    player.sendMessage("click type inventory: " + clickType);
-                    System.out.println("slot inv: " + slot);
-                    inventoryConditionResult.setCancel(false);
-                });
+inventory.addInventoryCondition((player, slot, clickType, inventoryConditionResult) -> {
+   player.sendMessage("click type inventory: " + clickType);
+   System.out.println("slot inv: " + slot);
+   inventoryConditionResult.setCancel(false);
+});
 ```
 ## InventoryPreClickEvent (see [the events page](https://github.com/Minestom/Minestom/wiki/Events))
 
