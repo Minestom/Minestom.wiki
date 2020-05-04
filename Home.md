@@ -12,4 +12,5 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 * [Schedulers](https://github.com/Minestom/Minestom/wiki/Schedulers)
 * Entities
 * Data
+* Storage
 * Commands
