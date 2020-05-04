@@ -25,11 +25,13 @@ Instances do need to have a ChunkGenerator specified, without it no chunk can be
 instance.setChunkGenerator(YOUR_GENERATOR);
 ```
 
-It is also important to notice that, by default, the chunks of the instance are only stored in memory. In order to have them stored in file in a persistent way you need to specify a "chunk folder" and to save regularly manually
+It is also important to notice that, by default, the chunks of the instance are only stored in memory. In order to have them stored in a persistent way you need to specify a "StorageFolder" and to save regularly manually.
+Check [here](https://github.com/Minestom/Minestom/wiki/Storage) if you want more information about storage
 
 ```java
-// Here is how to create an instance having a chunk folder
-InstanceContainer instanceContainer = instanceManager.createInstanceContainer(YOUR_CHUNK_FOLDER);
+// Here is how to create an instance having a storage folder
+StorageFolder storageFolder = MinecraftServer.getStorageManager().getFolder("chunk_data");
+InstanceContainer instanceContainer = instanceManager.createInstanceContainer(storageFolder);
 // Save all chunks to files, you can specify a callback in order to know when the saving is done
 instanceContainer.saveChunksToFolder();
 ```
