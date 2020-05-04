@@ -8,14 +8,14 @@ SchedulerManager schedulerManager = MinecraftServer.getSchedulerManager();
 schedulerManager.addRepeatingTask(new TaskRunnable() {
    @Override
    public void run() {
-   // This method is gonna be called each 5 ticks
+   // This method is gonna be called every 5 ticks
 }, new UpdateOption(5 /*Time in tick*/, TimeUnit.TICK));
 
 // Second scheduler, the delayed task
 schedulerManager.addDelayedTask(new TaskRunnable() {
    @Override
    public void run() {
-   // This method is gonna be called in 1 tick
+   // This method is gonna be called after 1 tick
 }, new UpdateOption(1 /*Time in tick*/, TimeUnit.TICK));
 
 // The third and last one, the shutdown task
