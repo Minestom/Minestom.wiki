@@ -27,4 +27,12 @@ Here is a correct example:
     }
 ```
 
-However even after those steps you will not be able to connect, what we miss here is an instance (the world)
+However even after those steps, you will not be able to connect, what we miss here is an instance (the world)
+
+_Please check the [instances](https://github.com/Minestom/Minestom/wiki/Instances) and [events](https://github.com/Minestom/Minestom/wiki/Events) pages if you have any question of how to create/listen to one_
+
+```java
+player.addEventCallback(PlayerLoginEvent.class, event -> {
+   event.setSpawningInstance(YOUR_SPAWNING_INSTANCE);
+});
+```
