@@ -26,7 +26,8 @@ instance.setChunkGenerator(YOUR_GENERATOR);
 ```
 
 It is also important to notice that, by default, the chunks of the instance are only stored in memory. In order to have them stored in a persistent way you need to specify a "StorageFolder" and to save regularly manually.
-Check [here](https://github.com/Minestom/Minestom/wiki/Storage) if you want more information about storage
+
+Check [here](https://github.com/Minestom/Minestom/wiki/Storage) if you want more information about storage (do not forget to define a StorageSystem beforehand)
 
 ```java
 // Here is how to create an instance having a storage folder
