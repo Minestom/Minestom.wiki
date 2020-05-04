@@ -28,7 +28,7 @@ Most of the data that you will store will be in the form of SerializableData.
 
 There are two kind of SerializableData that you would want to store:
 1. A Data object which should not change but be unique and applied to multiple objects
-2. A Data object linked to an element and which should be synchronized
+2. A Data object linked to an element (or shared to multiple) and which should be synchronized
 
 For the first type you would need:
 ```java
