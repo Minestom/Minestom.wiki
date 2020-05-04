@@ -9,7 +9,7 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 * [Chunk generator](https://github.com/Minestom/Minestom/wiki/Chunk-generator)
 * [Events](https://github.com/Minestom/Minestom/wiki/Events)
 * [Inventories](https://github.com/Minestom/Minestom/wiki/Inventories)
-* Schedulers
+* [Schedulers](https://github.com/Minestom/Minestom/wiki/Schedulers)
 * Entities
 * Data
 * Commands
