@@ -24,7 +24,7 @@ data = storageFolder.get("test");
 ```
 
 ## Integration with SerializableData
-Most of the data that you will store will be in the form of SerializableData.
+Most of the data that you will store will be in the form of SerializableData. ([see data](https://github.com/Minestom/Minestom/wiki/Data))
 
 There are two kind of SerializableData that you would want to store:
 1. A Data object which should not change but be unique and applied to multiple objects
