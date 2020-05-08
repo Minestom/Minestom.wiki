@@ -5,8 +5,7 @@ StorageManager storageManager = MinecraftServer.getStorageManager();
 You can and should define the StorageSystem (it defines how data is accessed, can be by using your OS file system or an external database for example)
 ```java
 // FileStorageSystem is the default system and uses your OS files to store data
-// WARNING: The storage system shouldn't be changed multiple times
-storageManager.defineStorageSystem(FileStorageSystem::new);
+storageManager.defineDefaultStorageSystem(FileStorageSystem::new);
 ```
 You can easily create your own by implementing the StorageSystem interface.
 
@@ -22,6 +21,8 @@ byte[] data;
 storageFolder.set("test", data);
 data = storageFolder.get("test");
 ```
+
+WARNING: You shouldn't open a data folder using a different StorageSystem than the one it has been created with
 
 ## Integration with SerializableData
 Most of the data that you will store will be in the form of SerializableData. ([see data](https://github.com/Minestom/Minestom/wiki/Data))
