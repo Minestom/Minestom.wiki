@@ -15,7 +15,7 @@ Here is a correct example:
         // Used to register events
         PlayerInit.init();
 
-        // Create the ResponseDataConsumer and start the server
+        // Start the server
         minecraftServer.start("localhost", 55555);
     }
 ```
