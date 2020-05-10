@@ -16,14 +16,7 @@ Here is a correct example:
         PlayerInit.init();
 
         // Create the ResponseDataConsumer and start the server
-        minecraftServer.start("localhost", 55555, (playerConnection, responseData) -> {
-            responseData.setName("1.15.2");
-            responseData.setProtocol(578);
-            responseData.setMaxPlayer(100);
-            responseData.setOnline(MinecraftServer.getConnectionManager().getOnlinePlayers().size());
-            responseData.setDescription("Test Minestom server");
-            responseData.setFavicon("data:image/png;base64,<data>");
-        });
+        minecraftServer.start("localhost", 55555);
     }
 ```
 
