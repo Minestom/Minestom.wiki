@@ -12,8 +12,7 @@ Here is a correct example:
         // Initialize the server
         MinecraftServer minecraftServer = MinecraftServer.init();
 
-        // Used to register events
-        PlayerInit.init();
+        // REGISTER EVENTS (set spawn instance, teleport player at spawn)
 
         // Start the server
         minecraftServer.start("localhost", 55555);
