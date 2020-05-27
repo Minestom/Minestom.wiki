@@ -14,3 +14,5 @@ dependencies {
     compile 'com.github.Minestom:Minestom:-SNAPSHOT'
 }
 ```
+
+Warning: Minestom needs Java 11 or newer in order to run
