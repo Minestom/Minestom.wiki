@@ -14,6 +14,7 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 * Scoreboard
 * Entities
 * Damage
+* Collision
 * [Data](https://github.com/Minestom/Minestom/wiki/Data)
 * [Storage](https://github.com/Minestom/Minestom/wiki/Storage)
 * Commands
