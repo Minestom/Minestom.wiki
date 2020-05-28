@@ -13,6 +13,7 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 * [Inventories](https://github.com/Minestom/Minestom/wiki/Inventories)
 * [Schedulers](https://github.com/Minestom/Minestom/wiki/Schedulers)
 * Scoreboard
+* Bossbar
 * Entities
 * Damage
 * Collision
