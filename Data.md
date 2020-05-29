@@ -13,4 +13,4 @@ int test = data.get("test");
 ## Serializable data
 A SerialiableData object can, as the name imply, be serialized.
 
-It should be used in hand with our [Storage system](https://github.com/Minestom/Minestom/wiki/Storage)
+It should be used in hand with our [Storage system](https://github.com/Minestom/Minestom/wiki/Storage#integration-with-serializabledata)
