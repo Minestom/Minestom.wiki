@@ -4,6 +4,17 @@ There are three ways of defining a player skin:
 * Using the method Player#setSkin(PlayerSkin)
 
 # How to retrieve skin data from Mojang
+
+## Using PlayerSkin methods
+PlayerSkin offers some utils methods to retrieve a skin using simple information such as a Mojang UUID or a Minecraft username
+```java
+PlayerSkin skinFromUUID = PlayerSkin.fromUuid(MOJANG_UUID_AS_STRING);
+
+PlayerSkin skinFromUsername = PlayerSkin.fromUsername("Notch");
+```
+WARNING: those methods make direct requests to the Mojang API, it is recommended to cache the values.
+
+## Retrieve texture value & signature manually
 Most of what I will say is described here: https://wiki.vg/Mojang_API#Username_-.3E_UUID_at_time
 
 You firstly need to get your Mojang UUID, which can be done by a request based on your username:
