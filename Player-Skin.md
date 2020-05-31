@@ -8,7 +8,7 @@ Most of what I will say is described here: https://wiki.vg/Mojang_API#Username_-
 
 You firstly need to get your Mojang UUID, which can be done by a request based on your username:
 ```
- GET https://api.mojang.com/users/profiles/minecraft/<username>?at=<timestamp>
+ GET https://api.mojang.com/users/profiles/minecraft/<username>
 ```
 Then, after getting your UUID:
 ```
