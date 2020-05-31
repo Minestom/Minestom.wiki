@@ -23,6 +23,7 @@ Basics events are listed [here](https://github.com/Minestom/Minestom/tree/master
 The recommended way of how and where to put the listeners is by using ConnectionManager#addPlayerInitialization, it is basically called just after the player object to be created
 
 ```java
+ConnectionManager connectionManager = MinecraftServer.getConnectionManager();
 connectionManager.addPlayerInitialization(player -> {
    // Do what you want with the player
    // player.addEventCallback ...
