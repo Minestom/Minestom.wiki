@@ -10,7 +10,7 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 * [Chunk generator](https://github.com/Minestom/Minestom/wiki/Chunk-generator)
 * [Events](https://github.com/Minestom/Minestom/wiki/Events)
 * [Player UUID](https://github.com/Minestom/Minestom/wiki/Player-UUID)
-* Player Skin
+* [Player Skin](https://github.com/Minestom/Minestom/wiki/Player-Skin)
 * Chat
 * ItemStack
 * [Inventories](https://github.com/Minestom/Minestom/wiki/Inventories)
