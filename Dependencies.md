@@ -3,6 +3,7 @@ Adding Minestom to your java project is really simple, the only thing you need i
 ```
 repositories {
     ...
+    maven { url 'https://libraries.minecraft.net' }
     maven { url 'https://jitpack.io' }
     ...
 }
