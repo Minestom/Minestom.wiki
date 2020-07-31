@@ -1,6 +1,6 @@
 Schedulers are fairly straightforward, they allow you to perform an action based on time.
 
-There are 4 types of schedulers, each on of them can be accessed by calling the `ScheudlerManager`.
+There are 4 types of schedulers, each one of them can be accessed by calling the `SchedulerManager`.
 
 ```JAVA
 ScheudleManager schedulerManager = MinecraftServer.getSchedulerManager();
