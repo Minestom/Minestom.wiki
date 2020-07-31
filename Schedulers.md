@@ -1,29 +1,42 @@
-Schedulers are pretty straightforward, it allows to execute an action based on time.
+Schedulers are fairly straightforward, they allow you to perform an action based on time.
 
-There are 3 kinds of schedulers, each one of them is accessible by getting the SchedulerManager by calling
-```java
-SchedulerManager schedulerManager = MinecraftServer.getSchedulerManager();
+There are 4 types of schedulers, each on of them can be accessed by calling the `ScheudlerManager`.
 
-// First scheduler, the repeating task
-schedulerManager.addRepeatingTask(new TaskRunnable() {
-   @Override
-   public void run() {
-   // This method is gonna be called every 5 ticks
-}, new UpdateOption(5 /*Time in tick*/, TimeUnit.TICK));
+```JAVA
+ScheudleManager schedulerManager = MinecraftServer.getSchedulerManager();
 
-// Second scheduler, the delayed task
-schedulerManager.addDelayedTask(new TaskRunnable() {
-   @Override
-   public void run() {
-   // This method is gonna be called after 1 tick
-}, new UpdateOption(1 /*Time in tick*/, TimeUnit.TICK));
+// First scheduler to repeat the task each time
+schedulerManager.buildTask(new Runnable() {
+            @Override
+            public void run() {
+                // This method is gonna be called every 5 ticks
+            }
+}).repeat(5 /*Time in tick*/, TimeUnit.TICK).schedule();
 
-// The third and last one, the shutdown task
-schedulerManager.addShutdownTask(new TaskRunnable() {
-   @Override
-   public void run() {
-   // This method is gonna be called when the server shutdown
-   // Can be used to save cached data
-});
+// Second scheduler that delays a task for a certain time
+schedulerManager.buildTask(new Runnable() {
+            @Override
+            public void run() {
+                // This method is gonna be called after 1 tick
+            }
+}).delay(1 /*Time in tick*/, TimeUnit.TICK).schedule();
 
+// Third scheduler, is a combination of a delayed task and a repeated task
+schedulerManager.buildTask(new Runnable() {
+            @Override
+            public void run() {
+                // This method is called with a 5 second delay and then called every 1 second.
+            }
+}).delay( 5/*Time in seconds*/, TimeUnit.SECOND).repeat(1 /*Time in seconds*/, TimeUnit.SECOND).schedule();
+
+// The fourth and last task is the shutdown task
+schedulerManager.buildShutdownTask(new Runnable() {
+    @Override
+    public void run() {
+        // This method is called when the server is shut down
+        // Can be used to store data, for example
+    }
+}).schedule();
 ```
+
+Thanks to [R0bbyYT](https://github.com/R0bbyYT)
