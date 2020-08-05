@@ -15,6 +15,7 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 * ItemStack
 * [Inventories](https://github.com/Minestom/Minestom/wiki/Inventories)
 * [Schedulers](https://github.com/Minestom/Minestom/wiki/Schedulers)
+* Advancements
 * Scoreboard
 * Bossbar
 * Entities
