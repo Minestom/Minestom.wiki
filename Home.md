@@ -25,3 +25,4 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 * [Data](https://github.com/Minestom/Minestom/wiki/Data)
 * [Storage](https://github.com/Minestom/Minestom/wiki/Storage)
 * Commands
+* [Map Rendering](https://github.com/Minestom/Minestom/wiki/MapRendering)
