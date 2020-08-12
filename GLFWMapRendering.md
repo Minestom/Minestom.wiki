@@ -53,7 +53,7 @@ If you want to use this mode manually, you can always convert a color index to a
 
 *You probably need modern OpenGL code for this to work, but you should be using modern OpenGL code in $currentYear anyway.*
 
-Adapting existing code, or thinking in map colors is not particularily convenient for important projects. For this reason, Minestom provides a post-processing shader that automatically converts from RGB to map colors for you. Enter `MapColorRenderer`.
+Adapting existing code, or thinking in map colors is not particularily convenient for complex/big/massive projects. For this reason, Minestom provides a post-processing shader that automatically converts from RGB to map colors for you. Enter `MapColorRenderer`.
 
 Example code to set it up:
 ```java
