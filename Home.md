@@ -9,6 +9,7 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 * [Blocks](https://github.com/Minestom/Minestom/wiki/Blocks)
 * [Chunk generator](https://github.com/Minestom/Minestom/wiki/Chunk-generator)
 * [Events](https://github.com/Minestom/Minestom/wiki/Events)
+* Extensions
 * [Player UUID](https://github.com/Minestom/Minestom/wiki/Player-UUID)
 * [Player Skin](https://github.com/Minestom/Minestom/wiki/Player-Skin)
 * Chat
