@@ -28,3 +28,4 @@ The goal is to make you feel familiar with our "low-level" API and make you capa
 * Commands
 * [Map Rendering](https://github.com/Minestom/Minestom/wiki/Map-Rendering)
 * Resource pack
+* [Mixin Support](https://github.com/Minestom/Minestom/wiki/Mixin-support)
