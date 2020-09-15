@@ -34,5 +34,5 @@ Check [here](https://github.com/Minestom/Minestom/wiki/Storage) if you want more
 StorageFolder storageFolder = MinecraftServer.getStorageManager().getFolder("chunk_data");
 InstanceContainer instanceContainer = instanceManager.createInstanceContainer(storageFolder);
 // Save all chunks to files, you can specify a callback in order to know when the saving is done
-instanceContainer.saveChunksToStorageFolder();
+instanceContainer.saveChunksToStorage();
 ```
