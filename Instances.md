@@ -1,31 +1,42 @@
-Instances are what replace "world" from Minecraft vanilla, those are lightweight and should offer similar properties
+# What is an instance
+Instances are what replace "world" from Minecraft vanilla, those are lightweight and should offer similar properties.
+There are multiple instances implementation, currently InstanceContainer and SharedInstance (both are explained below)
 
-They can be accessed by using the InstanceManager or by getting an entity instance
+All instances can be accessed by using the InstanceManager or by getting an entity instance
 ```java
 InstanceManager instanceManager = MinecraftServer.getInstanceManager()
 // Or
 Entity#getInstance
 ```
 
-There are two kinds of instance: InstanceContainer and SharedInstance
+Internally, the default Instance class have its own sets to store the entities in it, but all chunk based methods are abstract and meant to be implemented by a sub-class
 
-An InstanceContainer contains both chunks and entities, a SharedInstance needs to share chunks with its container.
+# InstanceContainer
+"Container" here means that this is an instance which can store chunks. And as every instances, have its own sets of entities
 
 You can create an InstanceContainer by calling:
 ```java
 InstanceContainer instanceContainer = instanceManager.createInstanceContainer();
 ```
-And a SharedInstance using:
-```java
-SharedInstance sharedInstance = instanceManager.createSharedInstance(instanceContainer);
-```
 
-Instances do need to have a ChunkGenerator specified, without it no chunk can be generated. (check [here](https://github.com/Minestom/Minestom/wiki/Chunk-generator) to make your own)
+In order to have a valid world generation, you need to specific which ChunkGenerator the instance should use, without it no chunk can be generated. (check [here](https://github.com/Minestom/Minestom/wiki/Chunk-generator) to make your own)
 ```java
 instance.setChunkGenerator(YOUR_GENERATOR);
 ```
 
-It is also important to notice that, by default, the chunks of the instance are only stored in memory. In order to have them stored in a persistent way, you need to specify a "StorageFolder" and save manually.
+# SharedInstance
+A SharedInstance needs to have an InstanceContainer linked to it.
+The "Shared" means that this is an instance which takes of all its chunks from its parent instance container
+
+What does it mean? That if you break or place a block to the instance container, the shared instance will also reflect the change (same if you place a block using the shared instance methods, changes will be reflected to the instance container and all of its shared instances)
+
+You can create a SharedInstance using:
+```java
+SharedInstance sharedInstance = instanceManager.createSharedInstance(instanceContainer);
+```
+
+# Save your instances/chunks
+It is also important to notice that, by default, the chunks of the instance are only stored in memory. In order to have them stored in a persistent way, you need to serialize and deserialize them. Please check the [Chunks management](https://github.com/Minestom/Minestom/wiki/Chunks-managment) page for further information
 
 Check [here](https://github.com/Minestom/Minestom/wiki/Storage) if you want more information about storage (do not forget to define a StorageSystem beforehand)
 
