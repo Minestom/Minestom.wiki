@@ -30,7 +30,7 @@ It is also important to notice that, by default, the chunks of the instance are 
 Check [here](https://github.com/Minestom/Minestom/wiki/Storage) if you want more information about storage (do not forget to define a StorageSystem beforehand)
 
 ```java
-// Here is how to create an instance having a storage folder
+// Here is how to create an instance having a storage location
 StorageLocation storageLocation = MinecraftServer.getStorageManager().getLocation("chunk_data");
 InstanceContainer instanceContainer = instanceManager.createInstanceContainer(storageLocation);
 // Save all chunks to files, you can specify a callback in order to know when the saving is done
