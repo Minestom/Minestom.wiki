@@ -11,6 +11,7 @@ repositories {
 ```
 
 And add the wanted Minestom version to your dependencies (https://jitpack.io/#Minestom/Minestom)
+I'd suggest against using "-SNAPSHOT" as the version since it seems that this does not automatically update
 ```
 dependencies {
     compile 'com.github.Minestom:Minestom:COMMIT_NUMBER'
