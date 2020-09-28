@@ -34,6 +34,14 @@ You can create a SharedInstance using:
 ```java
 SharedInstance sharedInstance = instanceManager.createSharedInstance(instanceContainer);
 ```
+# Create your own Instance type
+You are able to create your own class extending Instance and add entities to it. 
+
+In this case, the only thing you need to be aware of is that all instances need to be registered manually in the instance manager.
+```java
+instanceManager.registerInstance(YOUR_CUSTOM_INSTANCE);
+```
+This method is ONLY required if you instantiate your instance object manually, #createInstanceContainer and #createSharedInstance already register the instance internally.
 
 # Save your instances/chunks
 It is also important to notice that, by default, the chunks of the instance are only stored in memory. In order to have them stored in a persistent way, you need to serialize and deserialize them. Please check the [Chunks management](https://github.com/Minestom/Minestom/wiki/Chunks-managment) page for further information
