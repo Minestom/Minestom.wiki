@@ -10,3 +10,9 @@ When trying to save a chunk, [IChunkLoader#saveChunk](https://github.com/Minesto
 
 # Default behavior
 [BasicChunkLoader](https://github.com/Minestom/Minestom/blob/master/src/main/java/net/minestom/server/instance/MinestomBasicChunkLoader.java) is the default chunk loader used by all InstanceContainer, it does make use of the StorageLocation of the instance (WARNING: will not work if the storage location is null)
+
+# I still cannot join the instance
+Even if your instance is able to load chunks it doesn't mean that it will do so automatically. However, you can configure it to load them if itself.
+```java
+instanceContainer.enableAutoChunkLoad(true);
+```
