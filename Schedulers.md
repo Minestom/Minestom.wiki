@@ -1,5 +1,7 @@
 Schedulers are fairly straightforward, they allow you to perform an action based on time.
 
+Be aware that scheduled tasks are executed in their own thread pool, synchronization can be required depending on what you do.
+
 There are 4 types of schedulers, each one of them can be accessed by calling the `SchedulerManager`.
 
 ```JAVA
@@ -39,4 +41,4 @@ schedulerManager.buildShutdownTask(new Runnable() {
 }).schedule();
 ```
 
-Thanks to [R0bbyYT](https://github.com/R0bbyYT)
+Thanks to [R0bbyYT](https://github.com/R0bbyYT) for writing this.
