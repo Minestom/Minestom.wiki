@@ -1,5 +1,6 @@
 Summary:
 * [Writing your own extension for Minestom](https://github.com/Minestom/Minestom/wiki/Extensions#writing-your-own-extension-for-Minestom)
+* [How extensions are loaded](https://github.com/Minestom/Minestom/wiki/Extensions#how-extensions-are-loaded)
 * [Dependencies](https://github.com/Minestom/Minestom/wiki/Extensions#dependencies)
 * [Callback order](https://github.com/Minestom/Minestom/wiki/Extensions#callback-order)
 * [Testing in a dev environment](https://github.com/Minestom/Minestom/wiki/Extensions#testing-in-a-dev-environment)
