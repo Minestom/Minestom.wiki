@@ -1,10 +1,10 @@
 Summary:
-* [Writing your own extension for Minestom](https://github.com/Minestom/Minestom/wiki/Extensions#writing-your-own-extension-for-Minestom)
-* [How extensions are loaded](https://github.com/Minestom/Minestom/wiki/Extensions#how-extensions-are-loaded)
-* [Dependencies](https://github.com/Minestom/Minestom/wiki/Extensions#dependencies)
-* [Callback order](https://github.com/Minestom/Minestom/wiki/Extensions#callback-order)
-* [Testing in a dev environment](https://github.com/Minestom/Minestom/wiki/Extensions#testing-in-a-dev-environment)
-* [Dynamically unloading and (re)loading extensions](https://github.com/Minestom/Minestom/wiki/Extensions#dynamically-unloading-and-(re)loading-extensions)
+* [Writing your own extension for Minestom](#writing-your-own-extension-for-Minestom)
+* [How extensions are loaded](#how-extensions-are-loaded)
+* [Dependencies](#dependencies)
+* [Callback order](#callback-order)
+* [Testing in a dev environment](#testing-in-a-dev-environment)
+* [Dynamically unloading and (re)loading extensions](#dynamically-unloading-and-(re)loading-extensions)
 
 # Writing your own extension for Minestom
 *To test in a dev environnement, see last section.*
@@ -55,7 +55,7 @@ Then, create a `extension.json` at the root of the resources folder (`src/main/r
 * `codeModifiers (optional)`: List of code modifier fully qualified-named classes to modify Minestom classes at launch time
 * `mixinConfig (optional)`: Name of a JSON file for support of Mixin injection
 * `dependencies (optional)`: List of extension names required for this extension to work.
-* `externalDependencies (optional)`: List of external libraries used for this extension (see [Dependencies](https://github.com/Minestom/Minestom/wiki/Extensions#dependencies) section)
+* `externalDependencies (optional)`: List of external libraries used for this extension (see [Dependencies](#dependencies))
 
 # How extensions are loaded
 This section is purely informational and not required to work on extensions, but it is a good thing to know how extensions are loaded inside Minestom.
@@ -73,7 +73,7 @@ For extension dependencies, it simply checks if they are already loaded, or abou
 If the extension survived dependency solving, a new classloader is created for the extension to load its classes, and any potential code modifiers declared inside `extension.json` (including the Mixin config) are loaded.
 
 ### 4. Instanciation and callbacks
-The extension is then instanciated from the class provided inside `entrypoint`, and the `preInitialize`, `initialize` and `postInitialize` callbacks are called. (see [Callbacks](https://github.com/Minestom/Minestom/wiki/Extensions#callback-order) for more information)
+The extension is then instanciated from the class provided inside `entrypoint`, and the `preInitialize`, `initialize` and `postInitialize` callbacks are called. (see [Callback order](#callback-order) for more information)
 
 # Dependencies
 Minestom extensions can have two types of dependencies:
@@ -142,10 +142,10 @@ public class TestExtensionLauncher {
 ```
 
 # Dynamically unloading and (re)loading extensions
-* [Unloading](https://github.com/Minestom/Minestom/wiki/Extensions#unloading)
-* [Reloading](https://github.com/Minestom/Minestom/wiki/Extensions#reloading)
-* [Dynamic load](https://github.com/Minestom/Minestom/wiki/Extensions#dynamic-load)
-* [Swapping extension jar at runtime](https://github.com/Minestom/Minestom/wiki/Extensions#swapping-extension-jar-at-runtime)
+* [Unloading](#unloading)
+* [Reloading](#reloading)
+* [Dynamic load](#dynamic-load)
+* [Swapping extension jar at runtime](#swapping-extension-jar-at-runtime)
 
 ## Unloading
 Under the hood, Minestom registers each extension inside its own classloader. This allows extensions to be reloaded from disk without having to reboot the server.
