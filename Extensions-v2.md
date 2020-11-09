@@ -4,7 +4,7 @@ Summary:
 * [Dependencies](#dependencies)
 * [Callback order](#callback-order)
 * [Testing in a dev environment](#testing-in-a-dev-environment)
-* [Dynamically unloading and (re)loading extensions](#dynamically-unloading-and-(re)loading-extensions)
+* [Dynamically unloading and (re)loading extensions](#dynamically-unloading-and-reloading-extensions)
 
 # Writing your own extension for Minestom
 *To test in a dev environnement, see last section.*
